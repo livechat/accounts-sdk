@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.1.1] - 2026-12-22
+
+### Security
+- Resolve npm audit vulnerability in cross-spawn transitive dependency — argument injection on Windows via backslashes before a double quote (GHSA-m6qr-m48x-3xhh) (#155)
+- Resolve npm audit vulnerability in terser transitive dependency — input sourcemap `sourcesContent` leaks input source code (GHSA-6jpm-p5cq-9q44) (#159)
+- Resolve npm audit vulnerabilities in glob, minimatch, ws and semver transitive dev dependencies — glob `AbortSignal` cancellation bypass (GHSA-3g3m-2fjr-6pw4) and missing `ignore` pattern limit (GHSA-qxr8-q827-836c), minimatch globparts amplification DoS (GHSA-g3hv-75wg-m249) and `escape()` mismatch (GHSA-c859-jr93-m5j4), ws memory exhaustion DoS (GHSA-37g9-w4hg-h9qr), node-semver range parsing ReDoS (GHSA-rfgr-cjwv-66j6) (#160)
+
 ## [3.1.0] - 2026-11-18
 
 ### Added
@@ -216,7 +223,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Documentation
 - Updated readme with new features and usage
 
-[Unreleased]: https://github.com/livechat/accounts-sdk/compare/v3.1.0...HEAD
+[Unreleased]: https://github.com/livechat/accounts-sdk/compare/v3.1.1...HEAD
+[3.1.1]: https://github.com/livechat/accounts-sdk/compare/v3.1.0...v3.1.1
 [3.1.0]: https://github.com/livechat/accounts-sdk/compare/v3.0.5...v3.1.0
 [3.0.5]: https://github.com/livechat/accounts-sdk/compare/v3.0.4...v3.0.5
 [3.0.4]: https://github.com/livechat/accounts-sdk/compare/v3.0.3...v3.0.4
