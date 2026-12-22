@@ -84,5 +84,9 @@
   "dependencies": {
     "js-cookie": "^3.0.5",
     "qs": "^6.14.1"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
   }
 }
