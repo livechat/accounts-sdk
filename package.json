@@ -75,7 +75,7 @@
     "jest": "^30.0.0",
     "jest-environment-jsdom": "^30.2.0",
     "jiti": "^2.7.0",
-    "rollup": "^4.57.1",
+    "rollup": "^5.2.1",
     "rollup-plugin-serve": "^3.0.0",
     "ts-jest": "^29.4.9",
     "tslib": "^2.8.1",
